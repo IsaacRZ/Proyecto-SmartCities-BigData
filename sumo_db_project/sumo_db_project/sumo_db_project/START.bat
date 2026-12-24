@@ -63,8 +63,8 @@ echo   - Grafana:     http://localhost:3000
 echo.
 echo  Credenciales:
 echo   - PostgreSQL:  postgres / sumo123
-echo   - pgAdmin:     admin@sumo.com / admin123
-echo   - Grafana:     admin / admin123
+echo   - pgAdmin:     admin@sumo.com / PGADMIN_PASSWORD en .env
+echo   - Grafana:     admin / GRAFANA_ADMIN_PASSWORD en .env
 echo.
 echo  Próximos pasos:
 echo   1. Instala psycopg2: pip install psycopg2-binary

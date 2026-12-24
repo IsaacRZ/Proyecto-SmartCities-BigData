@@ -67,8 +67,8 @@ make analysis
 | Servicio | URL/Puerto | Credenciales |
 |----------|------------|--------------|
 | PostgreSQL | `localhost:5432` | postgres / sumo123 |
-| pgAdmin | http://localhost:5050 | admin@sumo.com / admin123 |
-| Grafana | http://localhost:3000 | admin / admin123 |
+| pgAdmin | http://localhost:5050 | admin@sumo.com / `PGADMIN_PASSWORD` de `.env` |
+| Grafana | http://localhost:3000 | admin / `GRAFANA_ADMIN_PASSWORD` de `.env` |
 
 ## Documentación Adicional
 

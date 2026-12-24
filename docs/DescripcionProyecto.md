@@ -58,8 +58,8 @@ Este componente proporciona la infraestructura necesaria para almacenar y visual
     ```
 * **Puntos de Acceso:**
     * **Base de datos PostgreSQL:** `localhost:5432` (Usuario: `postgres`, Contraseña: `sumo123`)
-    * **Grafana:** `http://localhost:3000` (Usuario: `admin`, Contraseña: `admin123`)
-    * **pgAdmin:** `http://localhost:5050` (Usuario: `admin@sumo.com`, Contraseña: `admin123`)
+    * **Grafana:** `http://localhost:3000` (Usuario: `admin`, Contraseña: la definida en `.env` (`GRAFANA_ADMIN_PASSWORD`))
+    * **pgAdmin:** `http://localhost:5050` (Usuario: `admin@sumo.com`, Contraseña: la definida en `.env` (`PGADMIN_PASSWORD`))
 
 * **Para detener los servicios:**
     ```bash

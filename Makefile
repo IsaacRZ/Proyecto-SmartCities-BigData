@@ -75,8 +75,8 @@ docker-all:
 	@echo ""
 	@echo "Services started:"
 	@echo "  - PostgreSQL/TimescaleDB: localhost:5432 (postgres/sumo123)"
-	@echo "  - pgAdmin: http://localhost:5050 (admin@sumo.com/admin123)"
-	@echo "  - Grafana: http://localhost:3000 (admin/admin123)"
+	@echo "  - pgAdmin: http://localhost:5050 (admin@sumo.com / PGADMIN_PASSWORD en .env)"
+	@echo "  - Grafana: http://localhost:3000 (admin / GRAFANA_ADMIN_PASSWORD en .env)"
 
 # Stop Docker services
 docker-down:
@@ -169,7 +169,7 @@ grafana:
 	@echo "Opening Grafana dashboard..."
 	@echo "URL: http://localhost:3000"
 	@echo "Username: admin"
-	@echo "Password: admin"
+	@echo "Password: GRAFANA_ADMIN_PASSWORD en .env"
 ifdef OS
 	start http://localhost:3000
 else
@@ -181,7 +181,7 @@ pgadmin:
 	@echo "Opening pgAdmin..."
 	@echo "URL: http://localhost:5050"
 	@echo "Username: admin@sumo.com"
-	@echo "Password: admin123"
+	@echo "Password: PGADMIN_PASSWORD en .env"
 ifdef OS
 	start http://localhost:5050
 else

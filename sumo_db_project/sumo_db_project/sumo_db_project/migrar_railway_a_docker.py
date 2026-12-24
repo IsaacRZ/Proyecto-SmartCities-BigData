@@ -1,3 +1,4 @@
+import os
 import psycopg2
 from psycopg2.extras import execute_values
 
@@ -5,11 +6,12 @@ from psycopg2.extras import execute_values
 # CONFIGURACIÓN
 
 railway_config = {
-    'host': 'caboose.proxy.rlwy.net',
-    'port': '17768',
-    'database': 'railway',
-    'user': 'postgres',
-    'password': 'GoSmDUXwjTOZWZNBOZqlFdNsAqWdJKCV'
+    # Credenciales leidas del entorno (ver .env.example); nunca hardcodeadas.
+    'host': os.environ['RAILWAY_DB_HOST'],
+    'port': os.environ['RAILWAY_DB_PORT'],
+    'database': os.environ.get('RAILWAY_DB_NAME', 'railway'),
+    'user': os.environ.get('RAILWAY_DB_USER', 'postgres'),
+    'password': os.environ['RAILWAY_DB_PASSWORD'],
 }
 
 docker_config = {
@@ -17,7 +19,7 @@ docker_config = {
     'port': '5432',
     'database': 'sumo_traffic',
     'user': 'postgres',
-    'password': 'sumo123'
+    'password': os.environ.get('POSTGRES_PASSWORD', 'sumo123')
 }
 
 def main():

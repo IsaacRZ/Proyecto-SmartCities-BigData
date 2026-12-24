@@ -47,7 +47,7 @@ python sumo_importer.py --dir "C:\ruta\a\tus\archivos" --run-name "Mi_Simulacion
 
 ### pgAdmin (Interfaz Gráfica)
 1. Abrir: http://localhost:5050
-2. Login: `admin@sumo.com` / `admin123`
+2. Login: `admin@sumo.com` / `PGADMIN_PASSWORD` de `.env`
 3. Add Server:
    - Name: `SUMO Traffic`
    - Host: `timescaledb`
@@ -63,7 +63,7 @@ python sumo_importer.py --dir "C:\ruta\a\tus\archivos" --run-name "Mi_Simulacion
 
 ### Grafana (Dashboards)
 1. Abrir: http://localhost:3000
-2. Login: `admin` / `admin123`
+2. Login: `admin` / `GRAFANA_ADMIN_PASSWORD` de `.env`
 3. Seguir guía en `GRAFANA_SETUP.md`
 
 ---

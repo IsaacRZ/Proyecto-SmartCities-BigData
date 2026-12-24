@@ -88,8 +88,8 @@ Deberías ver 3 contenedores corriendo: `sumo_traffic_db`, `sumo_pgadmin`, `sumo
 | Servicio | Usuario | Contraseña | Puerto/URL |
 |----------|---------|------------|------------|
 | PostgreSQL | `postgres` | `sumo123` | `localhost:5432` |
-| pgAdmin | `admin@sumo.com` | `admin123` | http://localhost:5050 |
-| Grafana | `admin` | `admin123` | http://localhost:3000 |
+| pgAdmin | `admin@sumo.com` | `PGADMIN_PASSWORD` (`.env`) | http://localhost:5050 |
+| Grafana | `admin` | `GRAFANA_ADMIN_PASSWORD` (`.env`) | http://localhost:3000 |
 
 ### Cambiar Contraseñas (Opcional):
 
@@ -129,7 +129,7 @@ python sumo_importer.py ^
 
 **Opción A: pgAdmin (Interfaz Gráfica)**
 1. Abre http://localhost:5050
-2. Login: `admin@sumo.com` / `admin123`
+2. Login: `admin@sumo.com` / `PGADMIN_PASSWORD` de `.env`
 3. Add New Server:
    - Name: `SUMO Traffic`
    - Host: `timescaledb` (nombre del contenedor)

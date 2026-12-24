@@ -5,7 +5,7 @@
 1. Abrir navegador: http://localhost:3000
 2. Login:
    - Usuario: `admin`
-   - Contraseña: `admin123`
+   - Contraseña: la definida en `.env` (`GRAFANA_ADMIN_PASSWORD`)
 3. (Opcional) Cambiar contraseña cuando lo pida
 
 ---
